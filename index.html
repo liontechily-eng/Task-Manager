@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="todo-container">
+      <div class="header">
+        <h2>Task Manager</h2>
+        <p class="sub-text">Organize your plans and be fired up🔥</p>
+      </div>
+      <form class="inputAction" id="inputAction">
+        <input
+          type="text"
+          placeholder="Add in task..."
+          autocomplete="off"
+          id="input"
+        />
+        <button id="btn">Add</button>
+      </form>
+      <ul id="task-container"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
